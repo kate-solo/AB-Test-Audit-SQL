@@ -7,7 +7,7 @@
 
 **5,012 of 32,485 real headline tests fail a basic fairness check: their versions did not get equal numbers of viewers.**
 98% of those failures sit in one 200-day block. A query that was not given the dates placed it at 25 Jun 2013 to
-10 Jan 2014, exactly the period the data owners have announced as unreliable.
+10 Jan 2014, within a day of the period the data owners have announced as unreliable.
 
 ## What I would recommend
 
@@ -74,6 +74,7 @@ with no true difference, using ASOS's real visitor counts and calendar.
 
 - The announcement covers a period, not single tests. A failed check is a warning, not proof that a given result is wrong.
 - The owners also found the problem from uneven viewer counts, so the matching dates confirm the query, not an independent cause.
+- The start day depends slightly on the score used: a simpler score (z value of the gap in fail rates) gives 26 Jun 2013 instead of 25 Jun 2013.
 - Before the block, 2.8% of tests fail, against 0.2% after it. Both are above chance; the cause is unknown.
 - "Gone on the last day" does not mean the early win was false. The 5% to 21% figure is a simulation, because true effects are
   never known in real tests. With this calendar a steady bar of |z| > 2.6 instead of 1.96 would keep daily checking near 5%.

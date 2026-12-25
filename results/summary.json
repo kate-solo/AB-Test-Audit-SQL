@@ -17,6 +17,10 @@
     "fail_rate_outside": 0.004671979898708335,
     "score": 8914.887946800463
   },
+  "window_simple_score": {
+    "first_day": "2013-06-26",
+    "last_day": "2014-01-10"
+  },
   "window_shuffled_score": 5.755092560388221,
   "window_announced": {
     "first_day": "2013-06-25",

@@ -7,7 +7,7 @@
 
 **{{failed}} of {{checked}} real headline tests fail a basic fairness check: their versions did not get equal numbers of viewers.**
 {{share_in_window}} of those failures sit in one {{days}}-day block. A query that was not given the dates placed it at {{first_day}} to
-{{last_day}}, exactly the period the data owners have announced as unreliable.
+{{last_day}}, within a day of the period the data owners have announced as unreliable.
 
 ## What I would recommend
 
@@ -74,6 +74,7 @@ with no true difference, using ASOS's real visitor counts and calendar.
 
 - The announcement covers a period, not single tests. A failed check is a warning, not proof that a given result is wrong.
 - The owners also found the problem from uneven viewer counts, so the matching dates confirm the query, not an independent cause.
+- The start day depends slightly on the score used: a simpler score (z value of the gap in fail rates) gives {{alt_first_day}} instead of {{first_day}}.
 - Before the block, {{before_rate}} of tests fail, against {{after_rate}} after it. Both are above chance; the cause is unknown.
 - "Gone on the last day" does not mean the early win was false. The {{peek_one}} to {{peek_daily}} figure is a simulation, because true effects are
   never known in real tests. With this calendar a steady bar of |z| > {{safe_z}} instead of 1.96 would keep daily checking near 5%.

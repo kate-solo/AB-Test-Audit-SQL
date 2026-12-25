@@ -28,6 +28,7 @@ r = {
     "window_found": row("select first_day::varchar as first_day, last_day::varchar as last_day, "
                         "date_diff('day', first_day, last_day) + 1 as days, tests_inside::int as tests_inside, "
                         "fail_rate_inside, fail_rate_outside, score from srm_window_scan order by score desc limit 1"),
+    "window_simple_score": row("select first_day::varchar as first_day, last_day::varchar as last_day from srm_window_scan_simple_score"),
     "window_shuffled_score": one("select score from shuffled_window_scan"),
     "window_announced": row("select first_day::varchar as first_day, last_day::varchar as last_day, tests_announced from announced_window"),
     "tests_in_announced_window": one("select count(*) from dim_test, announced_window where start_date between first_day and last_day"),
@@ -103,6 +104,7 @@ if not os.environ.get("SKIP_README"):
         "mc_tests": f"{r['multiple']['tests']:,}", "mc_naive": p(r["multiple"]["false_rate_naive"]), "mc_corrected": p(r["multiple"]["false_rate_corrected"], 1),
         "fair_rate": p(r["controls"]["fair split"]["fail_rate"], 2), "fair_n": f"{r['controls']['fair split']['simulated_tests']:,}",
         "broken_rate": p(r["controls"]["one arm loses 10%"]["fail_rate"]), "score": f"{r['window_found']['score']:,.0f}",
+        "alt_first_day": fmt(mdates.datestr2num(r["window_simple_score"]["first_day"])),
         "shuffled_score": f"{r['window_shuffled_score']:.0f}",
     }
     text = open("README.template.md").read()

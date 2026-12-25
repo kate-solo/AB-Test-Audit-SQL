@@ -1,0 +1,36 @@
+version: 2
+models:
+  - name: dim_test
+    description: One row per Upworthy test.
+    columns:
+      - name: test_id
+        data_tests: [unique, not_null]
+      - name: start_date
+        data_tests: [not_null]
+  - name: fct_arm
+    description: One row per version shown in a test.
+    columns:
+      - name: arm_id
+        data_tests: [unique, not_null]
+      - name: test_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_test'), field: test_id}
+  - name: dim_treatment
+    description: One row per ASOS treatment.
+    columns:
+      - name: treatment_id
+        data_tests: [unique, not_null]
+  - name: fct_daily_reading
+    description: Last reading of each day for every ASOS treatment and metric.
+    columns:
+      - name: treatment_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_treatment'), field: treatment_id}
+      - name: z
+        data_tests: [not_null]
+  - name: srm_by_test
+    columns:
+      - name: test_id
+        data_tests: [unique, not_null]

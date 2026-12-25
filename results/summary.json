@@ -1,0 +1,74 @@
+{
+  "tests_total": 32487,
+  "arms_total": 150817,
+  "viewers_total": 538272878,
+  "srm": {
+    "tests_checked": 32485,
+    "failed": 5012,
+    "fail_rate": 0.15428659381252885,
+    "failed_at_01": 6107
+  },
+  "window_found": {
+    "first_day": "2013-06-25",
+    "last_day": "2014-01-10",
+    "days": 200,
+    "tests_inside": 7014,
+    "fail_rate_inside": 0.6976047904191617,
+    "fail_rate_outside": 0.004671979898708335,
+    "score": 8914.887946800463
+  },
+  "window_shuffled_score": 5.755092560388221,
+  "window_announced": {
+    "first_day": "2013-06-25",
+    "last_day": "2014-01-10",
+    "tests_announced": 7004
+  },
+  "tests_in_announced_window": 7016,
+  "periods": {
+    "before": {
+      "tests": 2305,
+      "failed": 64,
+      "fail_rate": 0.02776572668112798
+    },
+    "announced window": {
+      "tests": 7014,
+      "failed": 4893,
+      "fail_rate": 0.6976047904191617
+    },
+    "after": {
+      "tests": 23166,
+      "failed": 55,
+      "fail_rate": 0.0023741690408357074
+    }
+  },
+  "peeking": {
+    "comparisons": 381,
+    "ever": 220,
+    "at_end": 105,
+    "vanished": 115,
+    "false_rate_one_look": 0.05186868686868687,
+    "false_rate_daily": 0.2123989898989899,
+    "safe_z": 2.6084977381144525,
+    "looks_median": 38.0,
+    "vanished_share": 0.5227272727272727
+  },
+  "multiple": {
+    "tests": 25352,
+    "naive": 17114,
+    "corrected": 10408,
+    "false_rate_naive": 0.2754417797412433,
+    "false_rate_corrected": 0.046031871252761127,
+    "lost_share": 0.3918429356082739
+  },
+  "controls": {
+    "fair split": {
+      "fail_rate": 0.0009912267200246267,
+      "simulated_tests": 324850
+    },
+    "one arm loses 10%": {
+      "fail_rate": 0.8486532245651839,
+      "simulated_tests": 324850
+    }
+  },
+  "share_of_fails_in_window": 0.9762569832402235
+}

@@ -1,0 +1,10 @@
+name: ab_test_audit
+version: "1.0.0"
+profile: ab_test_audit
+vars:
+  data_dir: data/raw      # CI overrides this with data/sample
+models:
+  ab_test_audit:
+    +materialized: table
+    staging:
+      +materialized: view

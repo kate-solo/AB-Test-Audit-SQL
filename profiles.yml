@@ -1,0 +1,9 @@
+ab_test_audit:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('AUDIT_DB', 'audit.duckdb') }}"
+      threads: 2
+      settings:
+        memory_limit: 1500MB

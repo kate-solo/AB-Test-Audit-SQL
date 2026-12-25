@@ -84,7 +84,7 @@ with no true difference, using ASOS's real visitor counts and calendar.
 ## Run it
 
 ```bash
-python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && uv tool install dbt-oss
+python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && uv tool install dbt-oss==2.0.15
 bash scripts/download.sh                                      # about 100 MB, reduced to 3 MB
 dbt build --profiles-dir . && python scripts/report.py
 ```

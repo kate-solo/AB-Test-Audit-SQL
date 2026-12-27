@@ -1,0 +1,39 @@
+/// 39,600 simulated tests without a true difference, on the real ASOS calendar.
+table 'Daily Simulation'
+
+	column Day
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Day
+
+	column 'Simulated Tests'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Simulated Tests
+
+	column 'Daily False Wins'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Daily False Wins
+
+	column 'Single False Wins'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Single False Wins
+
+	partition 'Daily Simulation' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Daily Simulation.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Day", Int64.Type}, {"Simulated Tests", Int64.Type}, {"Daily False Wins", Int64.Type}, {"Single False Wins", Int64.Type}})
+				in
+				    Typed

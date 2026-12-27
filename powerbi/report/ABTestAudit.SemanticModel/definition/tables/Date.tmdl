@@ -1,0 +1,44 @@
+/// One row per day, 21 January 2013 to 3 May 2015. Period: the block announced as unreliable, before it and after it.
+table Date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Date
+
+	column 'Week Start'
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Week Start
+
+	column Year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Period
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Period
+		sortByColumn: 'Period Order'
+
+	column 'Period Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Period Order
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Date.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"Week Start", type date}, {"Year", Int64.Type}, {"Period", type text}, {"Period Order", Int64.Type}})
+				in
+				    Typed

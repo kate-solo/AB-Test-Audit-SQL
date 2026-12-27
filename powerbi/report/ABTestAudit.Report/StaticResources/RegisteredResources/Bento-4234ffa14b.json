@@ -1,0 +1,401 @@
+{
+  "name": "Bento-4234ffa14b.json",
+  "dataColors": [
+    "#7a3fb5",
+    "#f2603c",
+    "#a99bb3",
+    "#665372",
+    "#8fbcef",
+    "#f9b894",
+    "#c3c9cf",
+    "#7a8794"
+  ],
+  "foreground": "#2a1236",
+  "background": "#ffffff",
+  "tableAccent": "#7a3fb5",
+  "good": "#7a3fb5",
+  "neutral": "#a99bb3",
+  "bad": "#f2603c",
+  "maximum": "#7a3fb5",
+  "center": "#ffffff",
+  "minimum": "#f2603c",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 12,
+      "color": "#2a1236"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#2a1236"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 24,
+      "color": "#2a1236"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#2a1236"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 13,
+            "fontColor": {
+              "solid": {
+                "color": "#2a1236"
+              }
+            },
+            "alignment": "left",
+            "titleWrap": true
+          }
+        ],
+        "subTitle": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 12,
+            "fontColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "titleWrap": true
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#f1ecf5"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#f1ecf5"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showAxisTitle": false,
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false,
+            "gridlineShow": false,
+            "showAxisTitle": false,
+            "fontSize": 12
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#2a1236"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "show": false,
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showTitle": false
+          }
+        ]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showAxisTitle": false,
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false,
+            "gridlineShow": false,
+            "showAxisTitle": false,
+            "fontSize": 12
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#2a1236"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "show": false,
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showTitle": false
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showAxisTitle": false,
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false,
+            "gridlineShow": false,
+            "showAxisTitle": false,
+            "fontSize": 12
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#2a1236"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "show": false,
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showTitle": false
+          }
+        ]
+      }
+    },
+    "barChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showAxisTitle": false,
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false,
+            "gridlineShow": false,
+            "showAxisTitle": false,
+            "fontSize": 12
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#2a1236"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "show": false,
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showTitle": false
+          }
+        ]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "categoryAxis": [
+          {
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showAxisTitle": false,
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "show": false,
+            "gridlineShow": false,
+            "showAxisTitle": false,
+            "fontSize": 12
+          }
+        ],
+        "labels": [
+          {
+            "show": true,
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#2a1236"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "show": false,
+            "fontSize": 12,
+            "labelColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            },
+            "showTitle": false
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "fontFamily": "Segoe UI Semibold",
+            "textSize": 12,
+            "fontColor": {
+              "solid": {
+                "color": "#665372"
+              }
+            }
+          }
+        ],
+        "items": [
+          {
+            "fontFamily": "Segoe UI",
+            "textSize": 12,
+            "fontColor": {
+              "solid": {
+                "color": "#2a1236"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontSize": 12,
+            "autoSizeColumnWidth": true,
+            "columnAdjustment": "growToFit"
+          }
+        ],
+        "rowHeaders": [
+          {
+            "fontSize": 12
+          }
+        ],
+        "values": [
+          {
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+/// One row per ASOS version and metric. The source does not name the metrics.
+table Comparison
+
+	column 'Comparison Key'
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Comparison Key
+
+	column Comparison
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Comparison
+		sortByColumn: 'Comparison Key'
+
+	column Metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Metric
+
+	column Outcome
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Outcome
+		sortByColumn: 'Outcome Order'
+
+	column 'Outcome Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Outcome Order
+
+	column 'Last Day'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Last Day
+
+	column Pick
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Pick
+		sortByColumn: 'Pick Order'
+
+	column 'Pick Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Pick Order
+
+	partition Comparison = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Comparison.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Comparison Key", Int64.Type}, {"Comparison", type text}, {"Metric", type text}, {"Outcome", type text}, {"Outcome Order", Int64.Type}, {"Last Day", Int64.Type}, {"Pick", type text}, {"Pick Order", Int64.Type}})
+				in
+				    Typed

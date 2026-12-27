@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "ABTestAudit"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7cdf6f2a-7175-42e2-9efb-4e0aa48952ff"
+  }
+}

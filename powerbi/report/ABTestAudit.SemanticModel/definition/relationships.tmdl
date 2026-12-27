@@ -1,0 +1,23 @@
+relationship 'Tests to Date'
+	fromColumn: Tests.'Start Date'
+	toColumn: Date.Date
+
+relationship 'Tests to Versions'
+	fromColumn: Tests.Versions
+	toColumn: Versions.Versions
+
+relationship 'Version Simulation to Versions'
+	fromColumn: 'Version Simulation'.Versions
+	toColumn: Versions.Versions
+
+relationship 'Daily Readings to Comparison'
+	fromColumn: 'Daily Readings'.'Comparison Key'
+	toColumn: Comparison.'Comparison Key'
+
+relationship 'Daily Readings to Day'
+	fromColumn: 'Daily Readings'.Day
+	toColumn: Day.Day
+
+relationship 'Daily Simulation to Day'
+	fromColumn: 'Daily Simulation'.Day
+	toColumn: Day.Day

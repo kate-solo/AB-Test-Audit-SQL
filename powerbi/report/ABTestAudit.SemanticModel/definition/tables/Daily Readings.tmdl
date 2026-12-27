@@ -1,0 +1,37 @@
+/// What an analyst sees on each day of an ASOS test: the z score so far.
+table 'Daily Readings'
+
+	column 'Comparison Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Comparison Key
+
+	column Day
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Day
+
+	column Z
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Z
+
+	column 'Is Last'
+		dataType: boolean
+		isHidden
+		summarizeBy: none
+		sourceColumn: Is Last
+
+	partition 'Daily Readings' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Daily Readings.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Comparison Key", Int64.Type}, {"Day", Int64.Type}, {"Z", type number}, {"Is Last", type logical}})
+				in
+				    Typed

@@ -1,0 +1,51 @@
+/// One row per Upworthy headline test with two or more versions. Largest Z is blank for tests left out of the winner count.
+table Tests
+
+	column 'Test Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Test Key
+
+	column 'Start Date'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Start Date
+
+	column Versions
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Versions
+
+	column Viewers
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Viewers
+
+	column 'Chi Square'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Chi Square
+
+	column 'Largest Z'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Largest Z
+
+	partition Tests = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Tests.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Test Key", Int64.Type}, {"Start Date", type date}, {"Versions", Int64.Type}, {"Viewers", Int64.Type}, {"Chi Square", type number}, {"Largest Z", type number}})
+				in
+				    Typed

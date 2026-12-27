@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "801388f885d587f263da",
+  "displayName": "Daily checks",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "78b222f2e9a16c2bb214",
+      "target": "ebfea219588c8abc5c5c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78b222f2e9a16c2bb214",
+      "target": "3b02380892068630c87d",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78b222f2e9a16c2bb214",
+      "target": "163cf00c6efd81db4622",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78b222f2e9a16c2bb214",
+      "target": "5a590bc6257c220af1ba",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78b222f2e9a16c2bb214",
+      "target": "4627455e965b13818771",
+      "type": "NoFilter"
+    },
+    {
+      "source": "78b222f2e9a16c2bb214",
+      "target": "bb7a395e47dbe4597b14",
+      "type": "NoFilter"
+    }
+  ],
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#f1ecf5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'bg.svg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "bg.svg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fill'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#f1ecf5'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

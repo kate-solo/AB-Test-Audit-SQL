@@ -17,6 +17,14 @@
 
 ![Weekly share of tests that fail the fair-split check](results/broken_tests_by_week.png)
 
+## Power BI report
+
+[![Pages of the Power BI report: 5,012 of 32,485 tests did not split their viewers fairly, and 98% of them sit in one block of 200 days](docs/powerbi-demo.gif)](docs/powerbi-1.png)
+
+Open `powerbi/report/ABTestAudit.pbix` in Power BI Desktop: the data is inside. To use the project version, open `powerbi/report/ABTestAudit.pbip`, set the `DataFolder` parameter to your local `powerbi/data/` folder and refresh.
+
+More pages: [daily checks](docs/powerbi-2.png), [many versions](docs/powerbi-3.png). Model, measures and checks: [`powerbi/`](powerbi/MODEL.md), [notes](powerbi/REPORT_NOTES.md).
+
 ## The three checks
 
 | Check | Data | Without the check | With it |
@@ -87,6 +95,7 @@ with no true difference, using ASOS's real visitor counts and calendar.
 python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && uv tool install dbt-oss==2.0.15
 bash scripts/download.sh                                      # about 100 MB, reduced to 3 MB
 dbt build --profiles-dir . && python scripts/report.py
+python scripts/export_powerbi.py                              # tables for the Power BI report
 ```
 
 ## Data and licence

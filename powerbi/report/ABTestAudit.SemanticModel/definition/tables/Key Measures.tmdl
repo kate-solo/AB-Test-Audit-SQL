@@ -1,0 +1,259 @@
+/// Holds the measures only.
+table 'Key Measures'
+
+	/// Tests that can be checked.
+	measure Tests = COUNTROWS ( Tests )
+		formatString: #,0
+		displayFolder: 1 Fair split
+
+	/// Tests whose versions did not get equal numbers of viewers.
+	measure 'Unfair Tests' =
+			VAR Loose = SELECTEDVALUE ( 'Fairness Limit'[Limit], "1 in 1,000" ) = "1 in 100"
+			VAR Failed =
+			    COUNTROWS (
+			        FILTER (
+			            Tests,
+			            Tests[Chi Square]
+			                > IF ( Loose, RELATED ( Versions[Chi Limit 1 in 100] ), RELATED ( Versions[Chi Limit 1 in 1000] ) )
+			        )
+			    )
+			RETURN
+			    IF ( [Tests] > 0, Failed + 0 )
+		formatString: #,0
+		displayFolder: 1 Fair split
+
+	/// Unfair tests as a share of all tests.
+	measure 'Unfair Share' = DIVIDE ( [Unfair Tests], [Tests] )
+		formatString: 0.0%
+		displayFolder: 1 Fair split
+
+	/// Viewers in the tests.
+	measure Viewers = SUM ( Tests[Viewers] )
+		formatString: #,0
+		displayFolder: 1 Fair split
+
+	/// Viewers whose test cannot be trusted.
+	measure 'Viewers in Unfair Tests' =
+			VAR Loose = SELECTEDVALUE ( 'Fairness Limit'[Limit], "1 in 1,000" ) = "1 in 100"
+			VAR Seen =
+			    SUMX (
+			        Tests,
+			        IF (
+			            Tests[Chi Square]
+			                > IF ( Loose, RELATED ( Versions[Chi Limit 1 in 100] ), RELATED ( Versions[Chi Limit 1 in 1000] ) ),
+			            Tests[Viewers]
+			        )
+			    )
+			RETURN
+			    IF ( [Tests] > 0, Seen + 0 )
+		formatString: #,0
+		displayFolder: 1 Fair split
+
+	/// Share of the unfair tests that sit in the announced block.
+	measure 'Block Share' = DIVIDE ( CALCULATE ( [Unfair Tests], KEEPFILTERS ( 'Date'[Period] = "In the block" ) ) + 0, [Unfair Tests] )
+		formatString: 0.0%
+		displayFolder: 1 Fair split
+
+	/// Unfair share inside the announced block.
+	measure 'Unfair Share in Block' = CALCULATE ( [Unfair Share], KEEPFILTERS ( 'Date'[Period] = "In the block" ) )
+		formatString: 0.0%
+		displayFolder: 1 Fair split
+
+	/// Unfair share before the block.
+	measure 'Unfair Share Before' = CALCULATE ( [Unfair Share], KEEPFILTERS ( 'Date'[Period] = "Before" ) )
+		formatString: 0.0%
+		displayFolder: 1 Fair split
+
+	/// Unfair share after the block.
+	measure 'Unfair Share After' = CALCULATE ( [Unfair Share], KEEPFILTERS ( 'Date'[Period] = "After" ) )
+		formatString: 0.0%
+		displayFolder: 1 Fair split
+
+	/// Version against control, one metric.
+	measure Comparisons = COUNTROWS ( Comparison )
+		formatString: #,0
+		displayFolder: 2 Daily checks
+
+	/// Comparisons that looked like a win on some day.
+	measure 'Early Wins' =
+			COUNTROWS (
+			    FILTER ( Comparison, CALCULATE ( MAXX ( 'Daily Readings', ABS ( 'Daily Readings'[Z] ) ) ) > 1.96 )
+			) + 0
+		formatString: #,0
+		displayFolder: 2 Daily checks
+
+	/// Comparisons that are a win on their last day.
+	measure 'Final Wins' =
+			COUNTROWS (
+			    FILTER ( 'Daily Readings', 'Daily Readings'[Is Last] && ABS ( 'Daily Readings'[Z] ) > 1.96 )
+			) + 0
+		formatString: #,0
+		displayFolder: 2 Daily checks
+
+	/// Early wins that are no longer there on the last day.
+	measure 'Gone Wins' = [Early Wins] - [Final Wins]
+		formatString: #,0
+		displayFolder: 2 Daily checks
+
+	/// Gone wins as a share of the early wins.
+	measure 'Gone Share' = DIVIDE ( [Gone Wins], [Early Wins] )
+		formatString: 0.0%
+		displayFolder: 2 Daily checks
+
+	/// Gap between version and control, in standard errors. Beyond 1.96 looks like a win.
+	measure 'Z Score' = AVERAGE ( 'Daily Readings'[Z] )
+		formatString: 0.00
+		displayFolder: 2 Daily checks
+
+	/// Days on which a result looked like a win.
+	measure 'Win Days' = COUNTROWS ( FILTER ( 'Daily Readings', ABS ( 'Daily Readings'[Z] ) > 1.96 ) ) + 0
+		formatString: #,0
+		displayFolder: 2 Daily checks
+
+	/// The z score on the last day.
+	measure 'Last Score' = CALCULATE ( [Z Score], KEEPFILTERS ( 'Daily Readings'[Is Last] = TRUE () ) )
+		formatString: 0.00
+		displayFolder: 2 Daily checks
+
+	/// Simulated tests without a true difference that show a win by this day when checked every day.
+	measure 'False Wins Daily' =
+			VAR LastDay = MAX ( 'Day'[Day] )
+			RETURN
+			    CALCULATE (
+			        DIVIDE ( SUM ( 'Daily Simulation'[Daily False Wins] ), SUM ( 'Daily Simulation'[Simulated Tests] ) ),
+			        'Day'[Day] = LastDay
+			    )
+		formatString: 0.0%
+		displayFolder: 2 Daily checks
+
+	/// The same tests, checked only once, on this day.
+	measure 'False Wins One Look' =
+			VAR LastDay = MAX ( 'Day'[Day] )
+			RETURN
+			    CALCULATE (
+			        DIVIDE ( SUM ( 'Daily Simulation'[Single False Wins] ), SUM ( 'Daily Simulation'[Simulated Tests] ) ),
+			        'Day'[Day] = LastDay
+			    )
+		formatString: 0.0%
+		displayFolder: 2 Daily checks
+
+	/// Tests outside the block that pass the fair-split check at 1 in 1,000.
+	measure 'Healthy Tests' = COUNT ( Tests[Largest Z] )
+		formatString: #,0
+		displayFolder: 3 Many versions
+
+	/// Healthy tests with at least one pair beyond 1.96.
+	measure Winners = IF ( [Healthy Tests] > 0, COUNTROWS ( FILTER ( Tests, Tests[Largest Z] > 1.96 ) ) + 0 )
+		formatString: #,0
+		displayFolder: 3 Many versions
+
+	/// Winners that also pass the limit for their number of pairs.
+	measure 'Kept Winners' = IF ( [Healthy Tests] > 0, COUNTROWS ( FILTER ( Tests, Tests[Largest Z] > RELATED ( Versions[Win Limit] ) ) ) + 0 )
+		formatString: #,0
+		displayFolder: 3 Many versions
+
+	/// Winners that do not survive the count of pairs.
+	measure 'Lost Winners' = [Winners] - [Kept Winners]
+		formatString: #,0
+		displayFolder: 3 Many versions
+
+	/// Lost winners as a share of the winners.
+	measure 'Lost Share' = DIVIDE ( [Lost Winners], [Winners] )
+		formatString: 0.0%
+		displayFolder: 3 Many versions
+
+	/// Winners as a share of the healthy tests.
+	measure 'Winner Share' = DIVIDE ( [Winners], [Healthy Tests] )
+		formatString: 0.0%
+		displayFolder: 3 Many versions
+
+	/// Kept winners as a share of the healthy tests.
+	measure 'Kept Share' = DIVIDE ( [Kept Winners], [Healthy Tests] )
+		formatString: 0.0%
+		displayFolder: 3 Many versions
+
+	/// Simulated tests with equal versions where some pair still beats 1.96.
+	measure 'False Winners' = DIVIDE ( SUM ( 'Version Simulation'[False Winners] ), SUM ( 'Version Simulation'[Simulated Tests] ) )
+		formatString: 0.0%
+		displayFolder: 3 Many versions
+
+	/// The same tests with the limit for their number of pairs.
+	measure 'False Winners Kept' = DIVIDE ( SUM ( 'Version Simulation'[False Winners Kept] ), SUM ( 'Version Simulation'[Simulated Tests] ) )
+		formatString: 0.0%
+		displayFolder: 3 Many versions
+
+	/// Lost winners as a share of the healthy tests.
+	measure 'Lost Share of Tests' = [Winner Share] - [Kept Share]
+		formatString: 0.0%
+		displayFolder: 3 Many versions
+
+	/// The z score on days when it looks like a win.
+	measure 'Z Beyond' = IF ( ABS ( [Z Score] ) > 1.96, [Z Score] )
+		formatString: 0.00
+		displayFolder: Display
+
+	/// Upper end of the z axis, with room for the win line.
+	measure 'Z Top' = MAX ( 2.6, MAXX ( ALL ( 'Day'[Day] ), [Z Score] ) + 0.4 )
+		formatString: 0.0
+		displayFolder: Display
+
+	/// Lower end of the z axis, with room for the win line.
+	measure 'Z Floor' = MIN ( -2.6, MINX ( ALL ( 'Day'[Day] ), [Z Score] ) - 0.4 )
+		formatString: 0.0
+		displayFolder: Display
+
+	/// Text under the figure.
+	measure 'Unfair Note' = FORMAT ( [Unfair Share], "0.0%" ) & " of " & FORMAT ( [Tests], "#,0" ) & " tests"
+		displayFolder: Display
+
+	/// Text under the figure.
+	measure 'Viewers Note' = "of " & FORMAT ( [Viewers] / 1000000, "#,0" ) & " million viewers"
+		displayFolder: Display
+
+	/// Text under the figure.
+	measure 'Gone Note' = FORMAT ( [Gone Share], "0%" ) & " of " & [Early Wins] & " early wins"
+		displayFolder: Display
+
+	/// Text under the figure.
+	measure 'Final Note' = "of " & [Comparisons] & " comparisons"
+		displayFolder: Display
+
+	/// Text under the figure.
+	measure 'Lost Note' = FORMAT ( [Lost Share], "0%" ) & " of " & FORMAT ( [Winners], "#,0" ) & " winners"
+		displayFolder: Display
+
+	/// Text under the figure.
+	measure 'Kept Note' = "of " & FORMAT ( [Healthy Tests], "#,0" ) & " healthy tests"
+		displayFolder: Display
+
+	/// Chart title with the share that sits in the block.
+	measure 'Block Title' = FORMAT ( [Block Share], "0%" ) & " of the unfair tests sit in one block of 200 days"
+		displayFolder: Display
+
+	/// What chance alone would give at the chosen limit.
+	measure 'Chance Note' = "Share of unfair tests. Chance alone gives " & IF ( SELECTEDVALUE ( 'Fairness Limit'[Limit] ) = "1 in 100", "1%", "0.1%" )
+		displayFolder: Display
+
+	/// Name and result of the chosen comparison.
+	measure 'Followed Test' =
+			VAR Result = SELECTEDVALUE ( Comparison[Outcome] )
+			RETURN
+			    IF (
+			        HASONEVALUE ( Comparison[Comparison] ),
+			        SELECTEDVALUE ( Comparison[Comparison] )
+			            & SWITCH ( Result, "Gone", ": a win that was gone by day ", "Kept", ": still a win on day ", ": no win up to day " )
+			            & SELECTEDVALUE ( Comparison[Last Day] ),
+			        "Choose one test"
+			    )
+		displayFolder: Display
+
+	column Key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Key
+
+	partition 'Key Measures' = m
+		mode: import
+		source = #table(type table [Key = Int64.Type], {})

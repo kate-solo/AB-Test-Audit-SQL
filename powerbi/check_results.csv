@@ -1,0 +1,523 @@
+context,measure,expected_sql,actual_dax,abs_difference,tolerance,result
+No filter,Tests,32485,32485,0,0,match
+No filter,Unfair Tests,5012,5012,0,0,match
+No filter,Unfair Share,0.15428659381252885,0.15428659381252885,0.0,1e-06,match
+No filter,Viewers,538272843,538272843,0,0,match
+No filter,Viewers in Unfair Tests,85670895,85670895,0,0,match
+No filter,Block Share,0.9762569832402235,0.9762569832402235,0.0,1e-06,match
+No filter,Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+No filter,Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+No filter,Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+No filter,Healthy Tests,25352,25352,0,0,match
+No filter,Winners,17114,17114,0,0,match
+No filter,Kept Winners,10408,10408,0,0,match
+No filter,Lost Winners,6706,6706,0,0,match
+No filter,Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+No filter,Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+No filter,Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+No filter,Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+No filter,Comparisons,381,381,0,0,match
+No filter,Early Wins,220,220,0,0,match
+No filter,Final Wins,105,105,0,0,match
+No filter,Gone Wins,115,115,0,0,match
+No filter,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+No filter,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+No filter,Win Days,3839,3839,0,0,match
+No filter,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+No filter,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+No filter,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+No filter,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+No filter,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Period = Before,Tests,2305,2305,0,0,match
+Period = Before,Unfair Tests,64,64,0,0,match
+Period = Before,Unfair Share,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+Period = Before,Viewers,28518019,28518019,0,0,match
+Period = Before,Viewers in Unfair Tests,831140,831140,0,0,match
+Period = Before,Block Share,0.0,0,0.0,1e-06,match
+Period = Before,Unfair Share in Block,BLANK,BLANK,,1e-06,match
+Period = Before,Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+Period = Before,Unfair Share After,BLANK,BLANK,,1e-06,match
+Period = Before,Healthy Tests,2241,2241,0,0,match
+Period = Before,Winners,1454,1454,0,0,match
+Period = Before,Kept Winners,1033,1033,0,0,match
+Period = Before,Lost Winners,421,421,0,0,match
+Period = Before,Lost Share,0.2895460797799175,0.2895460797799175,0.0,1e-06,match
+Period = Before,Winner Share,0.6488174921909862,0.6488174921909862,0.0,1e-06,match
+Period = Before,Kept Share,0.4609549308344489,0.4609549308344489,0.0,1e-06,match
+Period = Before,Lost Share of Tests,0.18786256135653726,0.18786256135653728,2.7755575615628914e-17,1e-06,match
+Period = Before,Comparisons,381,381,0,0,match
+Period = Before,Early Wins,220,220,0,0,match
+Period = Before,Final Wins,105,105,0,0,match
+Period = Before,Gone Wins,115,115,0,0,match
+Period = Before,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Period = Before,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Period = Before,Win Days,3839,3839,0,0,match
+Period = Before,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Period = Before,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Period = Before,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Period = Before,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Period = Before,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Period = In the block,Tests,7014,7014,0,0,match
+Period = In the block,Unfair Tests,4893,4893,0,0,match
+Period = In the block,Unfair Share,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+Period = In the block,Viewers,111882730,111882730,0,0,match
+Period = In the block,Viewers in Unfair Tests,83854298,83854298,0,0,match
+Period = In the block,Block Share,1.0,1,0.0,1e-06,match
+Period = In the block,Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+Period = In the block,Unfair Share Before,BLANK,BLANK,,1e-06,match
+Period = In the block,Unfair Share After,BLANK,BLANK,,1e-06,match
+Period = In the block,Healthy Tests,BLANK,BLANK,,0,match
+Period = In the block,Winners,BLANK,BLANK,,0,match
+Period = In the block,Kept Winners,BLANK,BLANK,,0,match
+Period = In the block,Lost Winners,BLANK,BLANK,,0,match
+Period = In the block,Lost Share,BLANK,BLANK,,1e-06,match
+Period = In the block,Winner Share,BLANK,BLANK,,1e-06,match
+Period = In the block,Kept Share,BLANK,BLANK,,1e-06,match
+Period = In the block,Lost Share of Tests,BLANK,BLANK,,1e-06,match
+Period = In the block,Comparisons,381,381,0,0,match
+Period = In the block,Early Wins,220,220,0,0,match
+Period = In the block,Final Wins,105,105,0,0,match
+Period = In the block,Gone Wins,115,115,0,0,match
+Period = In the block,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Period = In the block,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Period = In the block,Win Days,3839,3839,0,0,match
+Period = In the block,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Period = In the block,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Period = In the block,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Period = In the block,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Period = In the block,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Period = After,Tests,23166,23166,0,0,match
+Period = After,Unfair Tests,55,55,0,0,match
+Period = After,Unfair Share,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+Period = After,Viewers,397872094,397872094,0,0,match
+Period = After,Viewers in Unfair Tests,985457,985457,0,0,match
+Period = After,Block Share,0.0,0,0.0,1e-06,match
+Period = After,Unfair Share in Block,BLANK,BLANK,,1e-06,match
+Period = After,Unfair Share Before,BLANK,BLANK,,1e-06,match
+Period = After,Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+Period = After,Healthy Tests,23111,23111,0,0,match
+Period = After,Winners,15660,15660,0,0,match
+Period = After,Kept Winners,9375,9375,0,0,match
+Period = After,Lost Winners,6285,6285,0,0,match
+Period = After,Lost Share,0.4013409961685824,0.4013409961685824,0.0,1e-06,match
+Period = After,Winner Share,0.6775994115356324,0.6775994115356324,0.0,1e-06,match
+Period = After,Kept Share,0.4056509887066765,0.4056509887066765,0.0,1e-06,match
+Period = After,Lost Share of Tests,0.2719484228289559,0.2719484228289559,0.0,1e-06,match
+Period = After,Comparisons,381,381,0,0,match
+Period = After,Early Wins,220,220,0,0,match
+Period = After,Final Wins,105,105,0,0,match
+Period = After,Gone Wins,115,115,0,0,match
+Period = After,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Period = After,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Period = After,Win Days,3839,3839,0,0,match
+Period = After,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Period = After,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Period = After,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Period = After,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Period = After,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Year = 2013,Tests,9093,9093,0,0,match
+Year = 2013,Unfair Tests,4825,4825,0,0,match
+Year = 2013,Unfair Share,0.5306279555702188,0.5306279555702188,0.0,1e-06,match
+Year = 2013,Viewers,137064186,137064186,0,0,match
+Year = 2013,Viewers in Unfair Tests,82660672,82660672,0,0,match
+Year = 2013,Block Share,0.9867357512953367,0.9867357512953367,0.0,1e-06,match
+Year = 2013,Unfair Share in Block,0.7013847967000589,0.7013847967000589,0.0,1e-06,match
+Year = 2013,Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+Year = 2013,Unfair Share After,BLANK,BLANK,,1e-06,match
+Year = 2013,Healthy Tests,2241,2241,0,0,match
+Year = 2013,Winners,1454,1454,0,0,match
+Year = 2013,Kept Winners,1033,1033,0,0,match
+Year = 2013,Lost Winners,421,421,0,0,match
+Year = 2013,Lost Share,0.2895460797799175,0.2895460797799175,0.0,1e-06,match
+Year = 2013,Winner Share,0.6488174921909862,0.6488174921909862,0.0,1e-06,match
+Year = 2013,Kept Share,0.4609549308344489,0.4609549308344489,0.0,1e-06,match
+Year = 2013,Lost Share of Tests,0.18786256135653726,0.18786256135653728,2.7755575615628914e-17,1e-06,match
+Year = 2013,Comparisons,381,381,0,0,match
+Year = 2013,Early Wins,220,220,0,0,match
+Year = 2013,Final Wins,105,105,0,0,match
+Year = 2013,Gone Wins,115,115,0,0,match
+Year = 2013,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Year = 2013,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Year = 2013,Win Days,3839,3839,0,0,match
+Year = 2013,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Year = 2013,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Year = 2013,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Year = 2013,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Year = 2013,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Year = 2014,Tests,18977,18977,0,0,match
+Year = 2014,Unfair Tests,180,180,0,0,match
+Year = 2014,Unfair Share,0.009485166253886283,0.009485166253886283,0.0,1e-06,match
+Year = 2014,Viewers,347390196,347390196,0,0,match
+Year = 2014,Viewers in Unfair Tests,2929431,2929431,0,0,match
+Year = 2014,Block Share,0.7333333333333333,0.7333333333333333,0.0,1e-06,match
+Year = 2014,Unfair Share in Block,0.584070796460177,0.584070796460177,0.0,1e-06,match
+Year = 2014,Unfair Share Before,BLANK,BLANK,,1e-06,match
+Year = 2014,Unfair Share After,0.002559863473948056,0.002559863473948056,0.0,1e-06,match
+Year = 2014,Healthy Tests,18703,18703,0,0,match
+Year = 2014,Winners,12964,12964,0,0,match
+Year = 2014,Kept Winners,8011,8011,0,0,match
+Year = 2014,Lost Winners,4953,4953,0,0,match
+Year = 2014,Lost Share,0.38205800678802837,0.38205800678802837,0.0,1e-06,match
+Year = 2014,Winner Share,0.6931508314174196,0.6931508314174196,0.0,1e-06,match
+Year = 2014,Kept Share,0.4283270063626156,0.4283270063626156,0.0,1e-06,match
+Year = 2014,Lost Share of Tests,0.26482382505480406,0.264823825054804,5.551115123125783e-17,1e-06,match
+Year = 2014,Comparisons,381,381,0,0,match
+Year = 2014,Early Wins,220,220,0,0,match
+Year = 2014,Final Wins,105,105,0,0,match
+Year = 2014,Gone Wins,115,115,0,0,match
+Year = 2014,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Year = 2014,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Year = 2014,Win Days,3839,3839,0,0,match
+Year = 2014,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Year = 2014,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Year = 2014,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Year = 2014,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Year = 2014,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Versions = 4,Tests,16966,16966,0,0,match
+Versions = 4,Unfair Tests,4152,4152,0,0,match
+Versions = 4,Unfair Share,0.24472474360485677,0.24472474360485677,0.0,1e-06,match
+Versions = 4,Viewers,243148981,243148981,0,0,match
+Versions = 4,Viewers in Unfair Tests,68720595,68720595,0,0,match
+Versions = 4,Block Share,0.9826589595375722,0.9826589595375722,0.0,1e-06,match
+Versions = 4,Unfair Share in Block,0.699228791773779,0.699228791773779,0.0,1e-06,match
+Versions = 4,Unfair Share Before,0.02701271186440678,0.02701271186440678,0.0,1e-06,match
+Versions = 4,Unfair Share After,0.0022719896137617657,0.0022719896137617657,0.0,1e-06,match
+Versions = 4,Healthy Tests,11059,11059,0,0,match
+Versions = 4,Winners,6837,6837,0,0,match
+Versions = 4,Kept Winners,4394,4394,0,0,match
+Versions = 4,Lost Winners,2443,2443,0,0,match
+Versions = 4,Lost Share,0.35732046219101943,0.35732046219101943,0.0,1e-06,match
+Versions = 4,Winner Share,0.6182294963378244,0.6182294963378244,0.0,1e-06,match
+Versions = 4,Kept Share,0.3973234469662718,0.3973234469662718,0.0,1e-06,match
+Versions = 4,Lost Share of Tests,0.2209060493715526,0.22090604937155262,2.7755575615628914e-17,1e-06,match
+Versions = 4,Comparisons,381,381,0,0,match
+Versions = 4,Early Wins,220,220,0,0,match
+Versions = 4,Final Wins,105,105,0,0,match
+Versions = 4,Gone Wins,115,115,0,0,match
+Versions = 4,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Versions = 4,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Versions = 4,Win Days,3839,3839,0,0,match
+Versions = 4,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Versions = 4,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Versions = 4,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Versions = 4,False Winners,0.21177321638484492,0.21177321638484492,0.0,1e-06,match
+Versions = 4,False Winners Kept,0.04665882991228863,0.04665882991228863,0.0,1e-06,match
+Versions = 6,Tests,5682,5682,0,0,match
+Versions = 6,Unfair Tests,80,80,0,0,match
+Versions = 6,Unfair Share,0.014079549454417459,0.014079549454417459,0.0,1e-06,match
+Versions = 6,Viewers,121207079,121207079,0,0,match
+Versions = 6,Viewers in Unfair Tests,1924634,1924634,0,0,match
+Versions = 6,Block Share,0.8375,0.8375,0.0,1e-06,match
+Versions = 6,Unfair Share in Block,0.881578947368421,0.881578947368421,0.0,1e-06,match
+Versions = 6,Unfair Share Before,0.0,0,0.0,1e-06,match
+Versions = 6,Unfair Share After,0.0023214285714285715,0.0023214285714285715,0.0,1e-06,match
+Versions = 6,Healthy Tests,5593,5593,0,0,match
+Versions = 6,Winners,4435,4435,0,0,match
+Versions = 6,Kept Winners,2530,2530,0,0,match
+Versions = 6,Lost Winners,1905,1905,0,0,match
+Versions = 6,Lost Share,0.4295377677564825,0.4295377677564825,0.0,1e-06,match
+Versions = 6,Winner Share,0.7929554800643662,0.7929554800643662,0.0,1e-06,match
+Versions = 6,Kept Share,0.45235115322724834,0.45235115322724834,0.0,1e-06,match
+Versions = 6,Lost Share of Tests,0.34060432683711783,0.3406043268371179,5.551115123125783e-17,1e-06,match
+Versions = 6,Comparisons,381,381,0,0,match
+Versions = 6,Early Wins,220,220,0,0,match
+Versions = 6,Final Wins,105,105,0,0,match
+Versions = 6,Gone Wins,115,115,0,0,match
+Versions = 6,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Versions = 6,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Versions = 6,Win Days,3839,3839,0,0,match
+Versions = 6,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Versions = 6,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Versions = 6,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Versions = 6,False Winners,0.3602717682817808,0.3602717682817808,0.0,1e-06,match
+Versions = 6,False Winners Kept,0.0425531914893617,0.0425531914893617,0.0,1e-06,match
+Version Group = 8+,Tests,753,753,0,0,match
+Version Group = 8+,Unfair Tests,41,41,0,0,match
+Version Group = 8+,Unfair Share,0.05444887118193891,0.05444887118193891,0.0,1e-06,match
+Version Group = 8+,Viewers,23594749,23594749,0,0,match
+Version Group = 8+,Viewers in Unfair Tests,1362939,1362939,0,0,match
+Version Group = 8+,Block Share,0.9512195121951219,0.9512195121951219,0.0,1e-06,match
+Version Group = 8+,Unfair Share in Block,0.975,0.975,0.0,1e-06,match
+Version Group = 8+,Unfair Share Before,BLANK,BLANK,,1e-06,match
+Version Group = 8+,Unfair Share After,0.002805049088359046,0.002805049088359046,0.0,1e-06,match
+Version Group = 8+,Healthy Tests,711,711,0,0,match
+Version Group = 8+,Winners,665,665,0,0,match
+Version Group = 8+,Kept Winners,390,390,0,0,match
+Version Group = 8+,Lost Winners,275,275,0,0,match
+Version Group = 8+,Lost Share,0.41353383458646614,0.41353383458646614,0.0,1e-06,match
+Version Group = 8+,Winner Share,0.9353023909985936,0.9353023909985936,0.0,1e-06,match
+Version Group = 8+,Kept Share,0.5485232067510548,0.5485232067510548,0.0,1e-06,match
+Version Group = 8+,Lost Share of Tests,0.38677918424753865,0.38677918424753877,1.1102230246251565e-16,1e-06,match
+Version Group = 8+,Comparisons,381,381,0,0,match
+Version Group = 8+,Early Wins,220,220,0,0,match
+Version Group = 8+,Final Wins,105,105,0,0,match
+Version Group = 8+,Gone Wins,115,115,0,0,match
+Version Group = 8+,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Version Group = 8+,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Version Group = 8+,Win Days,3839,3839,0,0,match
+Version Group = 8+,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Version Group = 8+,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Version Group = 8+,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Version Group = 8+,False Winners,0.5372714486638537,0.5372714486638537,0.0,1e-06,match
+Version Group = 8+,False Winners Kept,0.04781997187060478,0.04781997187060478,0.0,1e-06,match
+"Period = In the block, Versions = 4",Tests,5835,5835,0,0,match
+"Period = In the block, Versions = 4",Unfair Tests,4080,4080,0,0,match
+"Period = In the block, Versions = 4",Unfair Share,0.699228791773779,0.699228791773779,0.0,1e-06,match
+"Period = In the block, Versions = 4",Viewers,90868132,90868132,0,0,match
+"Period = In the block, Versions = 4",Viewers in Unfair Tests,67706895,67706895,0,0,match
+"Period = In the block, Versions = 4",Block Share,1.0,1,0.0,1e-06,match
+"Period = In the block, Versions = 4",Unfair Share in Block,0.699228791773779,0.699228791773779,0.0,1e-06,match
+"Period = In the block, Versions = 4",Unfair Share Before,BLANK,BLANK,,1e-06,match
+"Period = In the block, Versions = 4",Unfair Share After,BLANK,BLANK,,1e-06,match
+"Period = In the block, Versions = 4",Healthy Tests,BLANK,BLANK,,0,match
+"Period = In the block, Versions = 4",Winners,BLANK,BLANK,,0,match
+"Period = In the block, Versions = 4",Kept Winners,BLANK,BLANK,,0,match
+"Period = In the block, Versions = 4",Lost Winners,BLANK,BLANK,,0,match
+"Period = In the block, Versions = 4",Lost Share,BLANK,BLANK,,1e-06,match
+"Period = In the block, Versions = 4",Winner Share,BLANK,BLANK,,1e-06,match
+"Period = In the block, Versions = 4",Kept Share,BLANK,BLANK,,1e-06,match
+"Period = In the block, Versions = 4",Lost Share of Tests,BLANK,BLANK,,1e-06,match
+"Period = In the block, Versions = 4",Comparisons,381,381,0,0,match
+"Period = In the block, Versions = 4",Early Wins,220,220,0,0,match
+"Period = In the block, Versions = 4",Final Wins,105,105,0,0,match
+"Period = In the block, Versions = 4",Gone Wins,115,115,0,0,match
+"Period = In the block, Versions = 4",Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+"Period = In the block, Versions = 4",Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+"Period = In the block, Versions = 4",Win Days,3839,3839,0,0,match
+"Period = In the block, Versions = 4",Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+"Period = In the block, Versions = 4",False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+"Period = In the block, Versions = 4",False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+"Period = In the block, Versions = 4",False Winners,0.21177321638484492,0.21177321638484492,0.0,1e-06,match
+"Period = In the block, Versions = 4",False Winners Kept,0.04665882991228863,0.04665882991228863,0.0,1e-06,match
+Limit = 1 in 100,Tests,32485,32485,0,0,match
+Limit = 1 in 100,Unfair Tests,6107,6107,0,0,match
+Limit = 1 in 100,Unfair Share,0.18799445898106817,0.18799445898106817,0.0,1e-06,match
+Limit = 1 in 100,Viewers,538272843,538272843,0,0,match
+Limit = 1 in 100,Viewers in Unfair Tests,101597847,101597847,0,0,match
+Limit = 1 in 100,Block Share,0.9066644833797282,0.9066644833797282,0.0,1e-06,match
+Limit = 1 in 100,Unfair Share in Block,0.7894211576846307,0.7894211576846307,0.0,1e-06,match
+Limit = 1 in 100,Unfair Share Before,0.08373101952277658,0.08373101952277658,0.0,1e-06,match
+Limit = 1 in 100,Unfair Share After,0.01627384960718294,0.01627384960718294,0.0,1e-06,match
+Limit = 1 in 100,Healthy Tests,25352,25352,0,0,match
+Limit = 1 in 100,Winners,17114,17114,0,0,match
+Limit = 1 in 100,Kept Winners,10408,10408,0,0,match
+Limit = 1 in 100,Lost Winners,6706,6706,0,0,match
+Limit = 1 in 100,Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+Limit = 1 in 100,Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+Limit = 1 in 100,Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+Limit = 1 in 100,Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+Limit = 1 in 100,Comparisons,381,381,0,0,match
+Limit = 1 in 100,Early Wins,220,220,0,0,match
+Limit = 1 in 100,Final Wins,105,105,0,0,match
+Limit = 1 in 100,Gone Wins,115,115,0,0,match
+Limit = 1 in 100,Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+Limit = 1 in 100,Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+Limit = 1 in 100,Win Days,3839,3839,0,0,match
+Limit = 1 in 100,Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+Limit = 1 in 100,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Limit = 1 in 100,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Limit = 1 in 100,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Limit = 1 in 100,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Tests,23166,23166,0,0,match
+"Limit = 1 in 100, Period = After",Unfair Tests,377,377,0,0,match
+"Limit = 1 in 100, Period = After",Unfair Share,0.01627384960718294,0.01627384960718294,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Viewers,397872094,397872094,0,0,match
+"Limit = 1 in 100, Period = After",Viewers in Unfair Tests,6496113,6496113,0,0,match
+"Limit = 1 in 100, Period = After",Block Share,0.0,0,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Unfair Share in Block,BLANK,BLANK,,1e-06,match
+"Limit = 1 in 100, Period = After",Unfair Share Before,BLANK,BLANK,,1e-06,match
+"Limit = 1 in 100, Period = After",Unfair Share After,0.01627384960718294,0.01627384960718294,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Healthy Tests,23111,23111,0,0,match
+"Limit = 1 in 100, Period = After",Winners,15660,15660,0,0,match
+"Limit = 1 in 100, Period = After",Kept Winners,9375,9375,0,0,match
+"Limit = 1 in 100, Period = After",Lost Winners,6285,6285,0,0,match
+"Limit = 1 in 100, Period = After",Lost Share,0.4013409961685824,0.4013409961685824,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Winner Share,0.6775994115356324,0.6775994115356324,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Kept Share,0.4056509887066765,0.4056509887066765,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Lost Share of Tests,0.2719484228289559,0.2719484228289559,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Comparisons,381,381,0,0,match
+"Limit = 1 in 100, Period = After",Early Wins,220,220,0,0,match
+"Limit = 1 in 100, Period = After",Final Wins,105,105,0,0,match
+"Limit = 1 in 100, Period = After",Gone Wins,115,115,0,0,match
+"Limit = 1 in 100, Period = After",Gone Share,0.5227272727272727,0.5227272727272727,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",Z Score,0.9647931867677331,0.9647931867677259,7.216449660063518e-15,1e-06,match
+"Limit = 1 in 100, Period = After",Win Days,3839,3839,0,0,match
+"Limit = 1 in 100, Period = After",Last Score,0.44292402585990154,0.44292402585990176,2.220446049250313e-16,1e-06,match
+"Limit = 1 in 100, Period = After",False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+"Limit = 1 in 100, Period = After",False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Metric = Metric 2,Tests,32485,32485,0,0,match
+Metric = Metric 2,Unfair Tests,5012,5012,0,0,match
+Metric = Metric 2,Unfair Share,0.15428659381252885,0.15428659381252885,0.0,1e-06,match
+Metric = Metric 2,Viewers,538272843,538272843,0,0,match
+Metric = Metric 2,Viewers in Unfair Tests,85670895,85670895,0,0,match
+Metric = Metric 2,Block Share,0.9762569832402235,0.9762569832402235,0.0,1e-06,match
+Metric = Metric 2,Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+Metric = Metric 2,Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+Metric = Metric 2,Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+Metric = Metric 2,Healthy Tests,25352,25352,0,0,match
+Metric = Metric 2,Winners,17114,17114,0,0,match
+Metric = Metric 2,Kept Winners,10408,10408,0,0,match
+Metric = Metric 2,Lost Winners,6706,6706,0,0,match
+Metric = Metric 2,Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+Metric = Metric 2,Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+Metric = Metric 2,Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+Metric = Metric 2,Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+Metric = Metric 2,Comparisons,94,94,0,0,match
+Metric = Metric 2,Early Wins,62,62,0,0,match
+Metric = Metric 2,Final Wins,27,27,0,0,match
+Metric = Metric 2,Gone Wins,35,35,0,0,match
+Metric = Metric 2,Gone Share,0.5645161290322581,0.5645161290322581,0.0,1e-06,match
+Metric = Metric 2,Z Score,1.1625929031834512,1.1625929031834508,4.440892098500626e-16,1e-06,match
+Metric = Metric 2,Win Days,925,925,0,0,match
+Metric = Metric 2,Last Score,0.4599421286430079,0.45994212864300776,1.1102230246251565e-16,1e-06,match
+Metric = Metric 2,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Metric = Metric 2,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Metric = Metric 2,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Metric = Metric 2,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Outcome = Gone,Tests,32485,32485,0,0,match
+Outcome = Gone,Unfair Tests,5012,5012,0,0,match
+Outcome = Gone,Unfair Share,0.15428659381252885,0.15428659381252885,0.0,1e-06,match
+Outcome = Gone,Viewers,538272843,538272843,0,0,match
+Outcome = Gone,Viewers in Unfair Tests,85670895,85670895,0,0,match
+Outcome = Gone,Block Share,0.9762569832402235,0.9762569832402235,0.0,1e-06,match
+Outcome = Gone,Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+Outcome = Gone,Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+Outcome = Gone,Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+Outcome = Gone,Healthy Tests,25352,25352,0,0,match
+Outcome = Gone,Winners,17114,17114,0,0,match
+Outcome = Gone,Kept Winners,10408,10408,0,0,match
+Outcome = Gone,Lost Winners,6706,6706,0,0,match
+Outcome = Gone,Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+Outcome = Gone,Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+Outcome = Gone,Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+Outcome = Gone,Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+Outcome = Gone,Comparisons,115,115,0,0,match
+Outcome = Gone,Early Wins,115,115,0,0,match
+Outcome = Gone,Final Wins,0,0,0,0,match
+Outcome = Gone,Gone Wins,115,115,0,0,match
+Outcome = Gone,Gone Share,1.0,1,0.0,1e-06,match
+Outcome = Gone,Z Score,-0.19077403655582534,-0.19077403655582553,1.942890293094024e-16,1e-06,match
+Outcome = Gone,Win Days,670,670,0,0,match
+Outcome = Gone,Last Score,-0.11835682801018439,-0.11835682801018443,4.163336342344337e-17,1e-06,match
+Outcome = Gone,False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+Outcome = Gone,False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+Outcome = Gone,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Outcome = Gone,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Tests,32485,32485,0,0,match
+"Metric = Metric 4, Outcome = Kept",Unfair Tests,5012,5012,0,0,match
+"Metric = Metric 4, Outcome = Kept",Unfair Share,0.15428659381252885,0.15428659381252885,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Viewers,538272843,538272843,0,0,match
+"Metric = Metric 4, Outcome = Kept",Viewers in Unfair Tests,85670895,85670895,0,0,match
+"Metric = Metric 4, Outcome = Kept",Block Share,0.9762569832402235,0.9762569832402235,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Healthy Tests,25352,25352,0,0,match
+"Metric = Metric 4, Outcome = Kept",Winners,17114,17114,0,0,match
+"Metric = Metric 4, Outcome = Kept",Kept Winners,10408,10408,0,0,match
+"Metric = Metric 4, Outcome = Kept",Lost Winners,6706,6706,0,0,match
+"Metric = Metric 4, Outcome = Kept",Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Comparisons,27,27,0,0,match
+"Metric = Metric 4, Outcome = Kept",Early Wins,27,27,0,0,match
+"Metric = Metric 4, Outcome = Kept",Final Wins,27,27,0,0,match
+"Metric = Metric 4, Outcome = Kept",Gone Wins,0,0,0,0,match
+"Metric = Metric 4, Outcome = Kept",Gone Share,0.0,0,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Z Score,2.186039808189904,2.1860398081899075,3.552713678800501e-15,1e-06,match
+"Metric = Metric 4, Outcome = Kept",Win Days,755,755,0,0,match
+"Metric = Metric 4, Outcome = Kept",Last Score,1.129073433113475,1.129073433113475,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+"Metric = Metric 4, Outcome = Kept",False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Tests,32485,32485,0,0,match
+"Comparison = Test 59, metric 4",Unfair Tests,5012,5012,0,0,match
+"Comparison = Test 59, metric 4",Unfair Share,0.15428659381252885,0.15428659381252885,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Viewers,538272843,538272843,0,0,match
+"Comparison = Test 59, metric 4",Viewers in Unfair Tests,85670895,85670895,0,0,match
+"Comparison = Test 59, metric 4",Block Share,0.9762569832402235,0.9762569832402235,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Healthy Tests,25352,25352,0,0,match
+"Comparison = Test 59, metric 4",Winners,17114,17114,0,0,match
+"Comparison = Test 59, metric 4",Kept Winners,10408,10408,0,0,match
+"Comparison = Test 59, metric 4",Lost Winners,6706,6706,0,0,match
+"Comparison = Test 59, metric 4",Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+"Comparison = Test 59, metric 4",Comparisons,1,1,0,0,match
+"Comparison = Test 59, metric 4",Early Wins,1,1,0,0,match
+"Comparison = Test 59, metric 4",Final Wins,0,0,0,0,match
+"Comparison = Test 59, metric 4",Gone Wins,1,1,0,0,match
+"Comparison = Test 59, metric 4",Gone Share,1.0,1,0.0,1e-06,match
+"Comparison = Test 59, metric 4",Z Score,1.0676141490786908,1.0676141490786906,2.220446049250313e-16,1e-06,match
+"Comparison = Test 59, metric 4",Win Days,12,12,0,0,match
+"Comparison = Test 59, metric 4",Last Score,0.06201858926848528,0.06201858926848528,0.0,1e-06,match
+"Comparison = Test 59, metric 4",False Wins Daily,0.2123989898989899,0.2123989898989899,0.0,1e-06,match
+"Comparison = Test 59, metric 4",False Wins One Look,0.05186868686868687,0.05186868686868687,0.0,1e-06,match
+"Comparison = Test 59, metric 4",False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+"Comparison = Test 59, metric 4",False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Day = 10,Tests,32485,32485,0,0,match
+Day = 10,Unfair Tests,5012,5012,0,0,match
+Day = 10,Unfair Share,0.15428659381252885,0.15428659381252885,0.0,1e-06,match
+Day = 10,Viewers,538272843,538272843,0,0,match
+Day = 10,Viewers in Unfair Tests,85670895,85670895,0,0,match
+Day = 10,Block Share,0.9762569832402235,0.9762569832402235,0.0,1e-06,match
+Day = 10,Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+Day = 10,Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+Day = 10,Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+Day = 10,Healthy Tests,25352,25352,0,0,match
+Day = 10,Winners,17114,17114,0,0,match
+Day = 10,Kept Winners,10408,10408,0,0,match
+Day = 10,Lost Winners,6706,6706,0,0,match
+Day = 10,Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+Day = 10,Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+Day = 10,Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+Day = 10,Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+Day = 10,Comparisons,381,381,0,0,match
+Day = 10,Early Wins,66,66,0,0,match
+Day = 10,Final Wins,0,0,0,0,match
+Day = 10,Gone Wins,66,66,0,0,match
+Day = 10,Gone Share,1.0,1,0.0,1e-06,match
+Day = 10,Z Score,0.06899645807759158,0.06899645807759158,0.0,1e-06,match
+Day = 10,Win Days,66,66,0,0,match
+Day = 10,Last Score,BLANK,BLANK,,1e-06,match
+Day = 10,False Wins Daily,0.1413611111111111,0.1413611111111111,0.0,1e-06,match
+Day = 10,False Wins One Look,0.050333333333333334,0.050333333333333334,0.0,1e-06,match
+Day = 10,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Day = 10,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match
+Day = 30,Tests,32485,32485,0,0,match
+Day = 30,Unfair Tests,5012,5012,0,0,match
+Day = 30,Unfair Share,0.15428659381252885,0.15428659381252885,0.0,1e-06,match
+Day = 30,Viewers,538272843,538272843,0,0,match
+Day = 30,Viewers in Unfair Tests,85670895,85670895,0,0,match
+Day = 30,Block Share,0.9762569832402235,0.9762569832402235,0.0,1e-06,match
+Day = 30,Unfair Share in Block,0.6976047904191617,0.6976047904191617,0.0,1e-06,match
+Day = 30,Unfair Share Before,0.02776572668112798,0.02776572668112798,0.0,1e-06,match
+Day = 30,Unfair Share After,0.0023741690408357074,0.0023741690408357074,0.0,1e-06,match
+Day = 30,Healthy Tests,25352,25352,0,0,match
+Day = 30,Winners,17114,17114,0,0,match
+Day = 30,Kept Winners,10408,10408,0,0,match
+Day = 30,Lost Winners,6706,6706,0,0,match
+Day = 30,Lost Share,0.39184293560827393,0.39184293560827393,0.0,1e-06,match
+Day = 30,Winner Share,0.6750552224676554,0.6750552224676554,0.0,1e-06,match
+Day = 30,Kept Share,0.4105396023982329,0.4105396023982329,0.0,1e-06,match
+Day = 30,Lost Share of Tests,0.26451562006942253,0.2645156200694225,5.551115123125783e-17,1e-06,match
+Day = 30,Comparisons,381,381,0,0,match
+Day = 30,Early Wins,73,73,0,0,match
+Day = 30,Final Wins,0,0,0,0,match
+Day = 30,Gone Wins,73,73,0,0,match
+Day = 30,Gone Share,1.0,1,0.0,1e-06,match
+Day = 30,Z Score,0.7620667781919035,0.7620667781919035,0.0,1e-06,match
+Day = 30,Win Days,73,73,0,0,match
+Day = 30,Last Score,BLANK,BLANK,,1e-06,match
+Day = 30,False Wins Daily,0.19294736842105265,0.19294736842105265,0.0,1e-06,match
+Day = 30,False Wins One Look,0.05131578947368421,0.05131578947368421,0.0,1e-06,match
+Day = 30,False Winners,0.2754417797412433,0.2754417797412433,0.0,1e-06,match
+Day = 30,False Winners Kept,0.046031871252761127,0.046031871252761127,0.0,1e-06,match

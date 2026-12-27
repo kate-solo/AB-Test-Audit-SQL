@@ -1,0 +1,25 @@
+/// How strict the fair-split check is. Not related to other tables; read by Unfair Tests.
+table 'Fairness Limit'
+
+	column 'Limit Order'
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Limit Order
+
+	column Limit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Limit
+		sortByColumn: 'Limit Order'
+
+	partition 'Fairness Limit' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Fairness Limit.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Limit Order", Int64.Type}, {"Limit", type text}})
+				in
+				    Typed

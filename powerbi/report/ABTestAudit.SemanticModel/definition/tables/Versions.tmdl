@@ -1,0 +1,54 @@
+/// One row per number of versions in a test, with the limits that belong to it.
+table Versions
+
+	column Versions
+		dataType: int64
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Versions
+
+	column 'Version Group'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Version Group
+		sortByColumn: 'Group Order'
+
+	column 'Group Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Group Order
+
+	column Pairs
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Pairs
+
+	column 'Chi Limit 1 in 1000'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Chi Limit 1 in 1000
+
+	column 'Chi Limit 1 in 100'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Chi Limit 1 in 100
+
+	column 'Win Limit'
+		dataType: double
+		summarizeBy: none
+		sourceColumn: Win Limit
+
+	partition Versions = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Versions.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Versions", Int64.Type}, {"Version Group", type text}, {"Group Order", Int64.Type}, {"Pairs", Int64.Type}, {"Chi Limit 1 in 1000", type number}, {"Chi Limit 1 in 100", type number}, {"Win Limit", type number}})
+				in
+				    Typed

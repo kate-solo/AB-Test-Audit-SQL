@@ -1,0 +1,18 @@
+/// Day of a test, 1 to 131.
+table Day
+
+	column Day
+		dataType: int64
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Day
+
+	partition Day = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Day.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Day", Int64.Type}})
+				in
+				    Typed

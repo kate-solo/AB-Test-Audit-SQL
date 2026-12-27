@@ -1,0 +1,39 @@
+/// 25,352 simulated tests whose versions are all equally good.
+table 'Version Simulation'
+
+	column Versions
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Versions
+
+	column 'Simulated Tests'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Simulated Tests
+
+	column 'False Winners'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: False Winners
+
+	column 'False Winners Kept'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: False Winners Kept
+
+	partition 'Version Simulation' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Version Simulation.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Versions", Int64.Type}, {"Simulated Tests", Int64.Type}, {"False Winners", Int64.Type}, {"False Winners Kept", Int64.Type}})
+				in
+				    Typed

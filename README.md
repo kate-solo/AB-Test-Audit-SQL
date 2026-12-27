@@ -17,6 +17,8 @@
 
 ![Weekly share of tests that fail the fair-split check](results/broken_tests_by_week.png)
 
+Power BI report: in progress.
+
 ## The three checks
 
 | Check | Data | Without the check | With it |

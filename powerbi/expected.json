@@ -1,0 +1,111 @@
+{
+  "Headline tests": {
+    "total": {
+      "Tests Checked": 32485,
+      "Failed Tests": 5012,
+      "Fail Rate": 0.15428659381252885,
+      "Share of All Failures": 1.0,
+      "Tests in Winner Check": 25352,
+      "Apparent Winners": 17114,
+      "Confirmed Winners": 10408,
+      "Apparent Winner Rate": 0.6750552224676554,
+      "Confirmed Winner Rate": 0.4105396023982329,
+      "Lost Winner Share": 0.3918429356082739
+    },
+    "Period = 2. Unreliable period": {
+      "Tests Checked": 7014,
+      "Failed Tests": 4893,
+      "Fail Rate": 0.6976047904191617,
+      "Share of All Failures": 0.9762569832402235,
+      "Tests in Winner Check": 0,
+      "Apparent Winners": 0,
+      "Confirmed Winners": 0,
+      "Apparent Winner Rate": null,
+      "Confirmed Winner Rate": null,
+      "Lost Winner Share": null
+    },
+    "Period = 3. After": {
+      "Tests Checked": 23166,
+      "Failed Tests": 55,
+      "Fail Rate": 0.0023741690408357074,
+      "Share of All Failures": 0.01097366320830008,
+      "Tests in Winner Check": 23111,
+      "Apparent Winners": 15660,
+      "Confirmed Winners": 9375,
+      "Apparent Winner Rate": 0.6775994115356324,
+      "Confirmed Winner Rate": 0.4056509887066765,
+      "Lost Winner Share": 0.4013409961685823
+    },
+    "Version Group = 4 versions": {
+      "Tests Checked": 16966,
+      "Failed Tests": 4152,
+      "Fail Rate": 0.24472474360485677,
+      "Share of All Failures": 0.8284118116520351,
+      "Tests in Winner Check": 11059,
+      "Apparent Winners": 6837,
+      "Confirmed Winners": 4394,
+      "Apparent Winner Rate": 0.6182294963378244,
+      "Confirmed Winner Rate": 0.3973234469662718,
+      "Lost Winner Share": 0.35732046219101943
+    },
+    "Year = 2014 and Version Group = 6 versions": {
+      "Tests Checked": 4453,
+      "Failed Tests": 17,
+      "Fail Rate": 0.0038176510217830676,
+      "Share of All Failures": 0.003391859537110934,
+      "Tests in Winner Check": 4433,
+      "Apparent Winners": 3583,
+      "Confirmed Winners": 2115,
+      "Apparent Winner Rate": 0.808256259869163,
+      "Confirmed Winner Rate": 0.47710354161967067,
+      "Lost Winner Share": 0.4097125313982696
+    }
+  },
+  "Shop comparisons": {
+    "total": {
+      "Comparisons": 381,
+      "Won on Some Day": 220,
+      "Still Won on Last Day": 105,
+      "Vanished Wins": 115,
+      "Vanished Share": 0.5227272727272727,
+      "Won So Far Share": 0.5774278215223098,
+      "Significant That Day Share": 0.24676994279102654
+    },
+    "Metric = Metric 1": {
+      "Comparisons": 99,
+      "Won on Some Day": 45,
+      "Still Won on Last Day": 26,
+      "Vanished Wins": 19,
+      "Vanished Share": 0.4222222222222222,
+      "Won So Far Share": 0.45454545454545453,
+      "Significant That Day Share": 0.2372673849167483
+    },
+    "Metric = Metric 2": {
+      "Comparisons": 94,
+      "Won on Some Day": 62,
+      "Still Won on Last Day": 27,
+      "Vanished Wins": 35,
+      "Vanished Share": 0.5645161290322581,
+      "Won So Far Share": 0.6595744680851063,
+      "Significant That Day Share": 0.24201988487702775
+    },
+    "Day No = 7": {
+      "Comparisons": 381,
+      "Won on Some Day": 220,
+      "Still Won on Last Day": 105,
+      "Vanished Wins": 115,
+      "Vanished Share": 0.5227272727272727,
+      "Won So Far Share": 0.29396325459317585,
+      "Significant That Day Share": 0.18151815181518152
+    },
+    "Day No = 28 and Metric = Metric 3": {
+      "Comparisons": 94,
+      "Won on Some Day": 56,
+      "Still Won on Last Day": 25,
+      "Vanished Wins": 31,
+      "Vanished Share": 0.5535714285714286,
+      "Won So Far Share": 0.46808510638297873,
+      "Significant That Day Share": 0.25
+    }
+  }
+}

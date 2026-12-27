@@ -2,6 +2,7 @@
 
 **Checks**
 - 29 measures match `expected.json` in all 18 filter contexts: 522 of 522 comparisons, run as real DAX queries. Details: `check_results.csv`.
+- A second export of the same results, written independently (commit 144f977), was compared too: 65 of 65 numbers are the same.
 - Negative control: with the relationship from Date to Tests switched off 161 of 522 comparisons fail; with 2.96 instead of 1.96 in Early Wins 51 fail. Both undone, 0 fail.
 - The unfair tests are counted again in DAX from the chi-square value and its limit; the pass/fail flag of the SQL model is not imported.
 

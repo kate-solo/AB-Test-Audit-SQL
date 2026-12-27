@@ -3,10 +3,10 @@
   "name": "a7fa22ce269a176a584c",
   "position": {
     "x": 36,
-    "y": 606,
+    "y": 598,
     "z": 17000,
     "width": 184,
-    "height": 84,
+    "height": 96,
     "tabOrder": 17000
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Unfair means: chance alone gives such a gap this rarely.",
+                    "value": "Unfair: chance alone gives such a gap this rarely. A warning, not proof.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "12pt",
@@ -41,7 +41,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Unfair means: chance alone gives such a gap this rarely.'"
+                  "Value": "'Unfair: chance alone gives such a gap this rarely. A warning, not proof.'"
                 }
               }
             }
